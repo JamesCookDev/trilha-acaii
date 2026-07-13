@@ -290,4 +290,3 @@ questão de reescrever esse módulo, sem tocar nas rotas.
 
 ---
 
-**Trilha**, © 2026 James Cook. Desenvolvido para a Rede de Produtores de Açaí do Pará.
